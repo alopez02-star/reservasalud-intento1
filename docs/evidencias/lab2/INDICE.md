@@ -21,3 +21,6 @@
 | E12a | G0: Gitleaks bloquea un secreto | [E12a_20261206T005419Z.txt](E12a_20261206T005419Z.txt) | `a0e343a` |  |
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261206T005432Z.txt](E12b_20261206T005432Z.txt) | `a0e343a` |  |
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261206T145007Z.txt](E13b_20261206T145007Z.txt) | `a0e343a` | [ejecución](https://github.com/alopez02-star/reservasalud/actions/runs/47589579514) |
+| E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261206T150911Z.txt](E14b_20261206T150911Z.txt) | `ef19ba3` | [PR #28](https://github.com/alopez02-star/reservasalud/pull/28) |
+| E14c | G3: estado del PR sin aprobación | [E14c_20261206T150911Z.txt](E14c_20261206T150911Z.txt) | `ef19ba3` | [PR #28](https://github.com/alopez02-star/reservasalud/pull/28) |
+| E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261206T150954Z.txt](E14a_20261206T150954Z.txt) | `f2c2258` | [PR #27](https://github.com/alopez02-star/reservasalud/pull/27) |
