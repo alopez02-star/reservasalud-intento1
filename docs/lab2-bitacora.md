@@ -203,7 +203,7 @@ Mi revisión SOLID, la auditoría de la revisión de la IA y la comparación de 
 | #15 (inyección SQL) | `suggestion:` una regla de Semgrep para que no vuelvan los f-strings dentro de `text(...)` | [comentario](https://github.com/alopez02-star/reservasalud/pull/15#discussion_r4777957805) |
 | #17 (revisión estructural) | `question:` si el punto 1.5 es una alucinación o es cierto en parte | [comentario](https://github.com/alopez02-star/reservasalud/pull/17#discussion_r4778066539) |
 
-Los comentarios los redacté con ayuda de IA y así consta en la declaración de uso de IA.
+Los comentarios de los PR #11 y #15 los redacté con ayuda de IA y así consta en la declaración de uso de IA (entrada 20).
 
 ## Sesión 3 (Partes G y H)
 
